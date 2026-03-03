@@ -1,0 +1,24 @@
+package com.klu.skill5;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Certification {
+    private int id = 501;
+    private String name = "NPTEL - Java";
+    private String dateOfCompletion = "2026-01-15";
+
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getDateOfCompletion() { return dateOfCompletion; }
+    public void setDateOfCompletion(String dateOfCompletion) { this.dateOfCompletion = dateOfCompletion; }
+
+    @Override
+    public String toString() {
+        return "Certification [id=" + id + ", name=" + name + ", dateOfCompletion=" + dateOfCompletion + "]";
+    }
+}
